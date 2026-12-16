@@ -8,5 +8,6 @@
 ## X-Category: Quests & Leveling
 ## X-License: MIT
 ## X-Website: https://github.com/RelevantJesse/RXPDualBoxSync
+## X-Curse-Project-ID: 1879591
 
 Sync.lua

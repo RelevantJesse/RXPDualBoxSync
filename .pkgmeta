@@ -7,3 +7,5 @@ ignore:
   - .github
   - README.md
   - LICENSE
+  - icon.png
+  - icon.jpg
