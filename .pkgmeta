@@ -1,0 +1,9 @@
+package-as: RXPDualBoxSync
+
+move-folders:
+  RXPDualBoxSync/RXPDualBoxSync: RXPDualBoxSync
+
+ignore:
+  - .github
+  - README.md
+  - LICENSE

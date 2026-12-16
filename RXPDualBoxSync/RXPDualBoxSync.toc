@@ -1,0 +1,12 @@
+## Interface: 16001, 11508, 11507, 11506, 20505, 20504
+## Title: RXP DualBox Sync
+## Notes: Live dual-box sync HUD for RestedXP Guides — tracks quest parity, step sync, Red/Green hold arrow, optional Magnetic Hold, XP parity delta, and WoW Forever buffs.
+## Author: RelevantJesse
+## Version: 1.2.5
+## Dependencies: RXPGuides
+## SavedVariables: RXPDualBoxSyncDB
+## X-Category: Quests & Leveling
+## X-License: MIT
+## X-Website: https://github.com/RelevantJesse/RXPDualBoxSync
+
+Sync.lua
